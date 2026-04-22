@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "adb-linux-mcp"
+version = "0.1.0"
+description = "MCP server for accessing Linux development boards via ADB"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "fastmcp>=2.0.0",
+]
+
+[project.scripts]
+adb-linux-mcp = "adb_linux_mcp.server:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

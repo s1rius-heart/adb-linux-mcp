@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "adb-buildroot": {
+      "command": "/home/admin01/miniconda3/bin/python",
+      "args": ["-m", "adb_mcp_server"],
+      "env": {}
+    }
+  }
+}

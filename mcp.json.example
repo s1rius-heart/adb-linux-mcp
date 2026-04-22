@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "adb-linux": {
+      "command": "python",
+      "args": ["-m", "adb_linux_mcp"],
+      "env": {}
+    }
+  }
+}
